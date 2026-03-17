@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id = "demo">This is para</p>
+    <button onclick="changecol()">Change color</button>
+
+    <script>
+        let isBlue = false ;  
+        function changecol(){
+          const ele =  document.getElementById("demo");
+          ele.style.color = isBlue ? "black" : "Blue";
+          isBlue = !isBlue
+        }
+    </script>
+</body>
+</html>

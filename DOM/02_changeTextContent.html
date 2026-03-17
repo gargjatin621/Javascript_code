@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chageText</title>
+</head>
+<body>
+    <p id="demo">Change style </p>
+    <button onclick="getstyle()">Apply style </button>
+
+    <script>
+        function getstyle() {
+           // document.querySelector("p").innerText = "This is new Para";
+            const text = document.getElementById("demo"); 
+            text.style.color = "blue";
+            text.style.fontSize = "50px"
+            //console.log(text);
+        }
+    </script>
+
+</body>
+</html>
